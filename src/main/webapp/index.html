@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Start Page</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body>
+        <h2>Formulario de Pedido de Café</h2>
+
+        <form action="Pedido" method="POST">
+            <label>Nombre Cliente:</label><br>
+            <input type="text" name="nombreclie"><br><br>
+
+            <label>Tipo de café:</label><br>
+            <input list="tiposCafe" name="tipo">
+            <datalist id="tiposCafe">
+                <option value="Arabica">
+                <option value="Robusta">
+                <option value="Blend">
+            </datalist>
+            <br><br>
+
+            <label>Término del café:</label><br>
+            <input list="terminosCafe" name="termino">
+            <datalist id="terminosCafe">
+                <option value="Molido">
+                <option value="En grano">
+            </datalist>
+            <br><br>
+
+            <label>Cantidad:</label><br>
+            <input list="cantidadCafe" name="cantidad">
+            <datalist id="cantidadCafe">
+                <option value="500">
+                <option value="350">
+                <option value="250">
+            </datalist>          
+            <br><br>
+
+            <label>Ubicación a enviar:</label><br>
+            <textarea name="ubicacionEnvi" rows="4" cols="40"></textarea><br><br>
+
+            <label>Fecha del pedido:</label><br>
+            <input type="date" name="fechaPedi"><br><br>
+
+            <button type="submit">Enviar pedido</button>
+        </form>
+    </body>
+</html>
